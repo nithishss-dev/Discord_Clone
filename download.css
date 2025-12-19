@@ -1,0 +1,654 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ body {
+        background:linear-gradient(180deg,rgb(62, 104, 241),black);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+        color: white;
+    
+    }
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 36px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.pagemenu{
+    display: flex;
+    align-items: center;
+    column-gap: 40px;
+    list-style-type: none;
+    font-size: 1rem;
+}
+.heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bolder;
+    font-size: 1.2rem;
+}
+.pagemenu li{
+    font-size: 1.5rem;
+    transition: transform 0.3 ease;
+}
+.pagemenu li:hover{
+    background-color: rgb(159, 159, 248);
+    border-radius: 10px;
+    padding: 5px;
+    transform: scale(1.2);
+}
+.heading img {
+    margin-top: 3px;
+    height: 50px;
+    width: 50px;
+}
+.mainlogo {
+    display: flex;
+    column-gap: 8px;
+}
+
+.login button {
+    padding: 10px 16px;
+    border-radius: 15px;
+    border: 1px solid white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/* loder animation */
+/* .loder{
+  height: 100%;
+  width:100%;
+  /* background-color: black; */
+  /* position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items:center ;
+  z-index: 2000;
+  animation: loder 2s forwards;
+  
+
+} */ */
+
+.loder .circle{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  width: 150px;
+  border: 20px solid;
+  border-radius: 50%;
+  border-color:#4169E1 #F5F5DC;
+  animation: loder 2s linear forwards;
+}
+
+/* animation */
+@keyframes loder{
+  0%{
+    transform: rotate(-360deg);
+    opacity: 1;
+    
+
+  }
+  50%{
+    transform: rotate(-360deg);
+    opacity: 1;
+
+  }
+  100%{
+    /* transform: rotate(360deg); */
+    opacity: 0;
+
+  }
+
+}
+@keyframes loder{
+  0%{
+    opacity: 1;
+  }
+  50%{
+    opacity: 1;
+  }
+  100%{
+    opacity: 0;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/* haeding of the page */
+.mainheading{
+    margin-top: 50px;
+   
+    
+}
+.mainheading h1{
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 900;
+    font-size: 5rem;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    text-transform: uppercase;
+}
+.mainheading p{
+    font-family: "Archivo Black", sans-serif;
+    width: 60%;
+    margin: auto;
+    margin-top: 30px;
+    text-align: center;
+
+
+}
+
+
+
+
+
+
+
+/* download options */
+.download2{
+    margin-top:40px;
+    display: flex;
+    justify-content: center;
+   
+
+}
+
+.download2 button {
+    padding: 13px 35px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1.2rem;
+    background-color: #5865f2;
+}
+.firstimgbox{
+    height: 800px;
+    width: 90%;
+    margin: auto;
+    margin-top:100px;
+
+}
+.firstimgbox img{
+    height: 100%;
+    width: 100%;
+}
+
+/* second box */
+
+.stylebox{
+    height: 600px;
+    width: 1200px;
+    border-radius:100px;
+    margin: auto;
+    margin-top: 200px;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.box1 .left{
+    height: 100%;
+    width: 50%;
+    background: linear-gradient(to bottom,rgb(65, 135, 240),rgb(187, 219, 250));
+    border-radius: 20%;
+    padding: 70px 30px;
+    text-align: center;
+}
+.box1 .left img{
+    margin-top:-8px ;
+    height: 40%;
+    width: 60%;
+}
+
+.box1 .right{
+    width: 60%;
+
+}
+.box1 .right div{
+    margin-top: 40px;
+}
+.box1 .right .heading{
+    width: 400px;
+    font-size: 1.6rem;
+    font-family: "Archivo Black", sans-serif;
+    margin:auto;
+    margin-top: 100px
+}
+.box1 .right .para{
+    text-align:left;
+    margin: auto;
+    margin-top: 20px;
+    margin-left: 120px;
+    font-family: "Archivo Black", sans-serif;
+}
+.box1 .buttons{
+   
+    margin-left: 120px;
+}
+.box1 .buttons button{
+    border: white;
+    background-color: white;
+    color: black;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+
+/* box 1 */
+
+.box2 .left{
+    height: 100%;
+    width: 50%;
+    background: linear-gradient(to bottom,rgb(139, 255, 139),rgb(176, 207, 176));
+    border-radius: 20%;
+    padding: 70px 30px;
+    text-align: center;
+}
+.box2 .left img{
+    margin-top:-20px ;
+    height: 50%;
+    width: 75%;
+    border-top-right-radius: 10%;
+    border-bottom-right-radius:15%;
+}
+
+/* box 3 */
+
+.box3 .left{
+    height: 100%;
+    width: 50%;
+    background: linear-gradient(to bottom,rgb(255, 192, 216),rgb(212, 189, 193));
+    border-radius: 20%;
+    padding: 70px 30px;
+    text-align: center;
+}
+.box3 .left img{
+    margin-top:-8px ;
+    height: 50%;
+    width: 75%;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+
+
+
+
+/* vengayam img */
+.vengayam{
+    height: 300px;
+    width: 300px;
+    margin-left:20px;
+
+}
+.vengayam img{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+/* bottom of the heading */
+.bottomheading{
+    margin-top: -100px;
+   
+    
+}
+.bottomheading h1{
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 900;
+    font-size: 5rem;
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    text-transform: uppercase;
+}
+.bottomheading p{
+    font-family: "Archivo Black", sans-serif;
+    width: 40%;
+    margin: auto;
+    margin-top: 30px;
+    text-align: center;
+
+
+}
+
+/* trophy images */
+.trophy{
+    height: 300px;
+    width: 300px;
+    margin-top: -100px;
+    margin-left: 900px;
+
+}
+.trophy img{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footer contents */
+
+footer{
+    margin-top: 50px;
+    width: 100%;
+    padding-top:100px ;
+    background: linear-gradient(to bottom,rgb(62, 60, 172),rgb(95, 147, 243));
+}
+
+.footerbox{
+
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.column1 p{
+    margin-top: 50px;
+    font-size: 1.2rem;
+    opacity: 0.7;
+}
+
+.selection{
+    height: 50px;
+    width: 300px;
+    margin-top: 10px;
+
+}
+
+.selection select{
+    height: 100%;
+    width:100%;
+    border:1px solid rgb(70, 89, 172) ;
+    border-radius: 15px;
+    font-size: 1.3rem;
+    padding: 10px;
+    color: white;
+    background-color: rgb(70, 89, 172);
+}
+
+.socialimg{
+    margin-top: 10px;
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-between;
+    
+
+}
+li{
+    list-style-type: none;
+    line-height: 35px;
+    font-size: 17px;
+}
+ul li:nth-child(1){
+    opacity: 0.7;
+}
+footer h1{
+    margin-top: 80px;
+    text-align: center;
+    font-size: 18rem;
+    font-weight: 500;
+    font-family: "Archivo Black", sans-serif;
+}
+
+
+/* media query */
+
+
+/* MEDIA QUERY FOR RESPONSIVENESS */
+@media screen and (max-width: 1200px) {
+    .stylebox {
+      width: 95%;
+      height: auto;
+      flex-direction: column;
+      border-radius: 50px;
+      padding: 30px;
+    }
+  
+    .box1 .left,
+    .box2 .left,
+    .box3 .left,
+    .box1 .right {
+      width: 100%;
+      padding: 40px 20px;
+      border-radius: 30px;
+    }
+  
+    .box1 .left img,
+    .box2 .left img,
+    .box3 .left img {
+      height: auto;
+      width: 80%;
+    }
+  
+    .box1 .right .heading {
+      width: 100%;
+      font-size: 1.3rem;
+      text-align: center;
+    }
+  
+    .box1 .right .para {
+      margin: 20px auto;
+      text-align: center;
+    }
+  
+    .box1 .buttons {
+      margin: auto;
+      text-align: center;
+    }
+  
+    .box1 .buttons button {
+      margin: 5px;
+    }
+  
+    .firstimgbox {
+      height: auto;
+      width: 95%;
+      margin-top: 50px;
+    }
+  
+    .vengayam,
+    .trophy {
+      height: 200px;
+      width: 200px;
+      margin: 40px auto;
+    }
+  
+    .trophy {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  
+    .bottomheading h1,
+    .mainheading h1 {
+      font-size: 2.5rem;
+      width: 90%;
+    }
+  
+    .bottomheading p,
+    .mainheading p {
+      width: 80%;
+    }
+  
+    .download2 {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    nav {
+      flex-direction: column;
+      align-items: center;
+      row-gap: 20px;
+      padding: 20px;
+    }
+  
+    .pagemenu {
+      flex-direction: column;
+      row-gap: 10px;
+    }
+  
+    .footerbox {
+      flex-direction: column;
+      align-items: center;
+      row-gap: 40px;
+    }
+  
+    footer h1 {
+      font-size: 4rem;
+    }
+  
+    .selection {
+      width: 200px;
+    }
+  
+    .socialimg {
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  }
+  
+  @media screen and (max-width: 768px) {
+    .mainheading h1,
+    .bottomheading h1 {
+      font-size: 2rem;
+    }
+  
+    .box1 .right .heading {
+      font-size: 1.1rem;
+    }
+  
+    .box1 .buttons button {
+      font-size: 0.9rem;
+      padding: 8px 20px;
+    }
+  
+    .login button {
+      font-size: 1rem;
+      padding: 8px 12px;
+    }
+  
+    .download2 button {
+      font-size: 1rem;
+      padding: 10px 20px;
+    }
+  
+    footer h1 {
+      font-size: 3rem;
+    }
+  
+    .stylebox {
+      border-radius: 30px;
+    }
+  
+    .selection {
+      width: 150px;
+    }
+  
+    .heading img {
+      height: 30px;
+      width: 30px;
+    }
+  }
+  
+  @media screen and (max-width: 480px) {
+    .mainheading h1,
+    .bottomheading h1 {
+      font-size: 1.5rem;
+    }
+  
+    .mainheading p,
+    .bottomheading p {
+      font-size: 0.9rem;
+    }
+  
+    .pagemenu li {
+      font-size: 1.1rem;
+    }
+  
+    .box1 .right .para,
+    .box1 .right .heading {
+      font-size: 1rem;
+    }
+  
+    .login button,
+    .download2 button {
+      font-size: 0.9rem;
+      padding: 8px 16px;
+    }
+  
+    .footerbox {
+      padding: 20px;
+    }
+  
+    footer h1 {
+      font-size: 2.5rem;
+    }
+  
+    .stylebox {
+      padding: 20px;
+    }
+  
+    .firstimgbox {
+      width: 100%;
+    }
+  
+    .vengayam,
+    .trophy {
+      height: 150px;
+      width: 150px;
+    }
+  }
+  

@@ -1,0 +1,874 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+.archivo-black-regular {
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("./images/bluemoonimg.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    overflow-x: hidden;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 36px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.pagemenu{
+    display: flex;
+    align-items: center;
+    column-gap: 40px;
+    list-style-type: none;
+   
+}
+.pagemenu li{
+    font-size: 1.5rem;
+    transition: transform 0.3 ease;
+}
+.pagemenu li:hover{
+    background-color: rgb(159, 159, 248);
+    border-radius: 10px;
+    padding: 5px;
+    transform: scale(1.2);
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bolder;
+    font-size: 1.2rem;
+}
+
+.heading img {
+    margin-top: 3px;
+    height: 50px;
+    width: 50px;
+}
+
+.mainlogo {
+    display: flex;
+    column-gap: 8px;
+}
+
+.login button {
+    padding: 10px 16px;
+    border-radius: 15px;
+    border: 1px solid white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/* main contaents */
+.maincontent {
+    display: flex;
+    width: 100%;
+
+
+}
+
+/* for desktop */
+.leftsidecontent {
+    width: 50%;
+    text-align: justify;
+    margin-top: 60px;
+    margin-left: 110px;
+
+
+}
+
+.leftsidecontent h1 {
+    font-size: 45px;
+    line-height: 40px;
+    font-weight: bold;
+    font-family: "Archivo Black", sans-serif;
+    text-transform: uppercase;
+}
+
+.leftsidecontent p {
+    text-align: justify;
+    font-size: 22px;
+    margin-top: 20px;
+    font-weight: lighter;
+
+}
+
+
+
+.rightsidecontent {
+    width: 50%;
+}
+
+.computer img {
+    width: 700px;
+    height: 530px;
+    position: absolute;
+    top: 80px;
+    right: 40px;
+
+}
+
+.robo img {
+    height: 60px;
+    width: 60px;
+    position: absolute;
+    top: 510px;
+    right: 630px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation: robo 4s linear 0s infinite;
+    z-index: 50;
+}
+@keyframes robo{
+    0%{
+        top:510px ;
+        
+    }
+   
+    40%{
+        top:530px;
+    }
+    75%{
+        top: 560px;
+    }
+    100%{
+        top: 580;
+    }
+}
+
+
+.girl img {
+    height: 300px;
+    width: 100px;
+    position: absolute;
+    top: 340px;
+    ;
+    right: 630px;
+
+
+}
+
+.boy img {
+    height: 230px;
+    width: 100px;
+    position: absolute;
+    top: 370px;
+    ;
+    right: 50px;
+
+}
+
+.pigtoy img {
+    position: absolute;
+    top: 450px;
+    right: 300px;
+    height: 160px;
+    width: 210px;
+
+}
+
+.leaf img {
+    position: absolute;
+    top: 410px;
+    right: 270px;
+    
+    
+    
+
+}
+
+
+
+/* End of the first main page */
+
+/* main logo animation */
+.frontlogoanimation{
+    height: 100%;
+    width:100%;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    z-index: 2000;
+    animation:hideitem 3s forwards ;
+
+}
+
+.frontlogoanimation img{
+    width:5%;
+    animation:zoomlogo 5s forwards;
+}
+
+/* animation */
+@keyframes zoomlogo{
+    0%{
+        transform: scale(1);
+        opacity: 1;
+    }
+    50%{
+        transform: scale(6);
+        opacity: 1;
+    }
+   100%{
+        transform: scale(12);
+        opacity: 0;
+    }
+}
+
+@keyframes hideitem{
+    0%{
+        opacity: 1;
+        visibility: visible;
+    }
+
+   80%{
+       opacity: 1;
+       visibility: visible;
+    }
+    100%{
+        opacity: 0;
+        visibility: hidden;
+        
+    }
+} 
+
+
+
+/* starting second page scroll */
+
+.download {
+    margin-top: 240px;
+    display: flex;
+    justify-content: center;
+    column-gap: 20px;
+
+}
+
+.download button {
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1.2rem;
+}
+
+.download .btn2 {
+    background-color: #5865f2;
+    color: white;
+}
+
+/* pig animation image style */
+
+.piggif img {
+    position: absolute;
+    right: 230px;
+    height: 100px;
+    width: 100px;
+    margin-top: -40px;
+    z-index: -1;
+
+
+}
+
+/* all  video box styles */
+.stylebox {
+    height: 600px;
+    width: 1200px;
+    margin: 40px;
+    border-radius: 100px;
+    background-color: #5865f2;
+    padding: 20px;
+    display: flex;
+    margin-top:200px ;
+}
+.box{
+    margin-top: 40px;
+}
+
+.video {
+    height: 100%;
+    width: 100%;
+    border-radius: 100px;
+
+}
+
+.box1 .right {
+    height: 100%;
+    width: 40%;
+    /* text-align:justify;  */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.box1 .right h1 {
+    margin-right: 50px;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+
+.box1 .right p {
+    font-size: 22px;
+    opacity: 0.8;
+}
+
+/* dize effect */
+.dice img{
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 1150px;
+    z-index: -2;
+    opacity: 0.5;
+    animation: dice  linear;
+    animation-timeline: view();
+    
+}
+
+/* dice animation */
+@keyframes dice{
+    from{
+        top: 1150px;
+    }
+    to{
+        top: 1500px;
+    }
+}
+
+
+/*  second box styling */
+
+.box2 .left {
+    height: 100%;
+    width: 40%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+
+
+.box2 .left h1 {
+  margin-right: 75px;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 40px;
+    text-transform: uppercase;
+    
+}
+
+.box2 .left p {
+    font-size: 22px;
+    opacity: 0.8;
+
+}
+
+/* third box styling */
+.box3 .right p {
+    margin-left: 50px;
+    font-size: 22px;
+    opacity: 0.8;
+}
+
+
+
+/* box fcse scrll animation */
+.coinanimation img{
+    height: 200px;
+    width: 200px;
+    opacity: 0.6;
+    z-index: -2;
+    position: absolute;
+    top: 2800px;
+    right: 20px;
+    animation: coin linear;
+    animation-timeline: view();
+
+}
+
+/* animation */
+@keyframes coin{
+    to{
+        top: 3500px
+    }
+}
+
+
+/* flycat scroll  */
+.flycatanimation img{
+    height: 200px;
+    width: 200px;
+    opacity: 0.6;
+    /* z-index: -2; */
+    position: absolute;
+    top: 4900px;
+    animation: flycat linear;
+    animation-timeline: view();
+
+}
+
+/* animation */
+@keyframes flycat{
+    frpm{
+        transform: translateX(0);
+        
+    }
+    to{
+        transform: translateX(1300px);
+    }
+}
+
+/* sroll bar style */
+.scrollbar {
+    height: 150px;
+    width: 100%;
+    background-color: rgb(122, 122, 240);
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+    color: white;
+}
+.scrollbar:hover ul{
+    animation-play-state: paused;
+}
+.scrollbar ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    animation: scroll 10s linear infinite;
+    
+}
+.unlist li {
+    font-family: "Archivo Black", sans-serif;
+    font-size: 4.5rem;
+    font-weight: 400;
+    list-style-type: none;
+}
+
+
+.scrollbar li img {
+    height: 30px;
+    width: 30px;
+}
+
+/* scroll animation */
+
+@keyframes scroll {
+    to{
+        transform: translateX(-50%);
+    }
+}
+
+/* fifth box styling */
+.box5 .right h1 {
+    margin-left: 50px;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+.box5 .right p {
+    margin-left: 50px;
+    font-size: 22px;
+    opacity: 0.8;
+}
+
+
+/* ----------end of all box style ------------ */
+
+.bigtext h1{
+font-family: "Archivo Black", sans-serif;
+font-weight: 500;
+font-size: 50px;
+text-align: center;
+margin: 100px 100px 10px 100px;
+}
+
+.download2{
+    margin-top:40px;
+    display: flex;
+    justify-content: center;
+   
+
+}
+
+.download2 button {
+    padding: 13px 35px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1.2rem;
+}
+.bottomimages{
+    position: relative;
+}
+
+.groupimage{
+    height: 450px;
+    width: 1000px;
+    margin: auto;
+    margin-top: 15px;
+    z-index: -100;
+    
+}
+.groupimage img{
+    height: 100%;
+    width: 100%;
+    
+}
+.robo2 img{
+    position: absolute;
+    left: 200px;
+    top: 260px;
+
+}
+.sittingpig img{
+    height: 400px;
+    width: 360px;
+    position: absolute;
+    left: 480px;
+    top:195px ;
+    z-index: 300;
+
+}
+.leaf2 img{
+    height: 60px;
+    width: 320x;
+    position: absolute;
+    top:130px;
+    left: 480px;
+}
+/* footer styele */
+footer{
+    width: 100%;
+    padding-top:100px ;
+    background: linear-gradient(to bottom,rgb(62, 60, 172),rgb(95, 147, 243));
+}
+
+.footerbox{
+
+    display: grid;
+    grid-template-columns:repeat(5, 1fr) ;
+    
+}
+
+.column1 p{
+    margin-top: 50px;
+    font-size: 1.2rem;
+    opacity: 0.7;
+}
+
+.selection{
+    height: 50px;
+    width: 300px;
+    margin-top: 10px;
+
+}
+
+.selection select{
+    height: 100%;
+    width:100%;
+    border:1px solid rgb(70, 89, 172) ;
+    border-radius: 15px;
+    font-size: 1.3rem;
+    padding: 10px;
+    color: white;
+    background-color: rgb(70, 89, 172);
+}
+
+.socialimg{
+    margin-top: 10px;
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-between;
+    
+
+}
+
+.column5 li,.column2 li,.column3 li,.column4 li{
+    list-style-type: none;
+    line-height: 35px;
+    font-size: 17px;
+}
+.footerbox ul li:nth-child(1){
+    opacity: 0.7;
+}
+footer h1{
+    margin-top: 80px;
+    text-align: center;
+    font-size: 18rem;
+    font-weight: 500;
+    font-family: "Archivo Black", sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* media querey */
+
+
+@media only screen and (max-width: 1024px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 10px;
+        gap: 20px;
+    }
+
+    .heading {
+        font-size: 1rem;
+        gap: 6px;
+    }
+
+    .heading img {
+        height: 30px;
+        width: 30px;
+    }
+
+    .pagemenu {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .pagemenu li {
+        font-size: 1.2rem;
+        padding: 5px 10px;
+    }
+
+    .login button {
+        padding: 8px 12px;
+        font-size: 16px;
+    }
+    
+    
+    .stylebox {
+        flex-direction: column;
+        width: 90%;
+        max-width: 720px;
+        height: auto;
+        border-radius: 40px;
+        padding: 20px;
+        margin: 100px auto;
+    }
+
+    .box1 .right, .box2 .left, .box3 .right, .box5 .right {
+        width: 100%;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .box1 .right h1,
+    .box2 .left h1,
+    .box5 .right h1 {
+        font-size: 28px;
+        margin: 0 0 10px 0;
+    }
+
+    .box1 .right p,
+    .box2 .left p,
+    .box3 .right p,
+    .box5 .right p {
+        font-size: 16px;
+        margin: 0 20px;
+    }
+
+    .video {
+        width: 320px;
+        height: 180px;
+        border-radius: 20px;
+        margin-left:60px;
+        border-radius: 20px;
+        
+    }
+
+    .scrollcontent {
+        font-size: 2rem;
+    }
+
+    .maincontent {
+        flex-direction: column;
+        width: 360px;
+        margin: auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .leftsidecontent, .rightsidecontent {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .leftsidecontent h1 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .leftsidecontent p {
+        font-size: 14px;
+    }
+
+    .computer img {
+        width: 100%;
+        height: auto;
+        position: relative;
+        right: 0;
+        top: 0;
+    }
+
+    .robo img, .girl img, .boy img, .pigtoy img, .leaf img {
+        display: none;
+    }
+
+    .download, .download2 {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .download button, .download2 button {
+        width: 280px;
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .bigtext h1 {
+        font-size: 30px;
+        margin: 60px 20px 10px;
+    }
+
+    .groupimage {
+        width: 320px;
+        height: auto;
+    }
+
+    .footerbox {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 30px;
+    }
+
+    .selection {
+        width: 100%;
+    }
+
+    footer h1 {
+        font-size: 6rem;
+    }
+
+    .socialimg {
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+    
+}
+
+@media only screen and (max-width: 576px) {
+    .maincontent {
+        width: 100%;
+        padding: 10px;
+        
+    }
+
+    .stylebox {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .video {
+        width: 280px;
+        height: 160px;
+    }
+
+    .leftsidecontent h1 {
+        font-size: 20px;
+        margin-left: 100px;
+    }
+
+    .leftsidecontent p {
+        font-size: 13px;
+        margin-left: 100px;
+    }
+
+    .box1 .right h1,
+    .box2 .left h1,
+    .box5 .right h1 {
+        font-size: 22px;
+    }
+
+    .box1 .right p,
+    .box2 .left p,
+    .box3 .right p,
+    .box5 .right p {
+        font-size: 14px;
+    }
+
+    .scrollcontent {
+        font-size: 1.5rem;
+    }
+
+    .footerbox {
+        grid-template-columns: 1fr;
+    }
+
+    footer h1 {
+        font-size: 4rem;
+    }
+    .piggif img{
+        display: none;
+    }
+    .sittingpig img, .leaf2 img,.robo2 img {
+        display: none;
+    }
+}
+
+ 

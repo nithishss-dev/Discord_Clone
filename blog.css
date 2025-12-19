@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("./images/webimg/bgimg.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 36px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.pagemenu{
+    display: flex;
+    align-items: center;
+    column-gap: 40px;
+    list-style-type: none;
+   
+}
+.pagemenu li{
+    font-size: 1.5rem;
+    transition: transform 0.3 ease;
+}
+.pagemenu li:hover{
+    background-color: rgb(159, 159, 248);
+    border-radius: 10px;
+    padding: 5px;
+    transform: scale(1.2);
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bolder;
+    font-size: 1.2rem;
+}
+
+.heading img {
+    margin-top: 3px;
+    height: 50px;
+    width: 50px;
+}
+.mainlogo {
+    display: flex;
+    column-gap: 8px;
+}
+
+.login button {
+    padding: 10px 16px;
+    border-radius: 15px;
+    border: 1px solid white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/* heading contents */
+
+.headcon{
+    margin-top: 100px;
+    text-align: center;
+}
+.headcon h1{
+    font-family: "Archivo Black", sans-serif;
+    font-size: 10rem;
+    font-weight: 800;
+    line-height: 140px;
+    
+}
+
+.buildingimg{
+    margin: auto;
+    margin-top: 100px;
+    height: 500px;
+    width: 1200px;
+    border: 1px solid transparent ;
+    border-radius: 100px;
+    overflow: hidden;
+   
+    
+}
+.buildingimg img{
+    height: 100%;
+    width: 100%;
+    border-radius: 100px;
+    transition: transform 0.3s ease;
+}
+.buildingimg:hover img{
+    transform: scale(1.2);
+}
+
+
+.content{
+    margin-top: 80px;
+    text-align: center;
+}
+.content h1{
+    font-size: 4rem;
+}
+
+
+/* grid boxex */
+
+.wholecontainer{
+    margin-top: 150px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: center;
+    margin: 30px;
+
+    
+    
+}
+
+.wholecontainer .box{
+    padding:40px;
+    border-radius: 50px;
+
+}
+.wholecontainer .box img{
+    height: 250px;
+    width: 450px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+}
+
+.wholecontainer .box:hover {
+    background: linear-gradient(to bottom,rgb(93, 93, 235),rgb(161, 161, 255));
+}
+
+/* explores  head*/
+.explorehead{
+    margin-top: 100px;
+    text-align: center;
+}
+.explorehead h1{
+    font-size: 4rem;
+    font-weight: 800;
+    font-family: "Archivo Black", sans-serif;
+}
+.explorehead p{
+    margin-top: 10px;
+    font-size:1.2rem ;
+}
+/* explore boxes */
+.explore{
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+    gap: 60px;
+    margin: 30px;
+}
+.smallbox{
+    /* background-color: blue; */
+    border-radius: 50px;
+    padding: 40px 10px;
+
+}
+
+.smallbox img{
+    height: 150px;
+    width: 300px;
+    border-radius: 50px;
+}
+
+.smallbox p{
+margin-top:30px ;    
+}
+.smallbox h1{
+    font-size: 1rem;
+    margin: 10px 100px 10px 100px ;
+
+}
+
+.smallbox:hover{
+    background: linear-gradient(to bottom,rgb(93, 93, 235),rgb(161, 161, 255));
+}
+
+
+/* footer style */
+footer{
+    width: 100%;
+    padding-top:100px ;
+    background: linear-gradient(to bottom,rgb(62, 60, 172),rgb(95, 147, 243));
+}
+
+.footerbox{
+
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    
+}
+
+.column1 p{
+    margin-top: 50px;
+    font-size: 1.2rem;
+    opacity: 0.7;
+}
+
+.selection{
+    height: 50px;
+    width: 300px;
+    margin-top: 10px;
+
+}
+
+.selection select{
+    height: 100%;
+    width:100%;
+    border:1px solid rgb(70, 89, 172) ;
+    border-radius: 15px;
+    font-size: 1.3rem;
+    padding: 10px;
+    color: white;
+    background-color: rgb(70, 89, 172);
+}
+
+.socialimg{
+    margin-top: 10px;
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-between;
+    
+
+}
+li{
+    list-style-type: none;
+    line-height: 35px;
+    font-size: 17px;
+}
+ul li:nth-child(1){
+    opacity: 0.7;
+}
+footer h1{
+    margin-top: 80px;
+    text-align: center;
+    font-size: 18rem;
+    font-weight: 500;
+    font-family: "Archivo Black", sans-serif;
+}
+
+/* media querey */
+
+
+
+@media screen and (max-width: 1200px) {
+    .buildingimg {
+        width: 90%;
+        height: auto;
+    }
+
+    .wholecontainer {
+        grid-template-columns: 1fr;
+    }
+
+    .explore {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .smallbox h1 {
+        margin: 10px 20px;
+    }
+
+    .footerbox {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    footer h1 {
+        font-size: 10rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .pagemenu {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .headcon h1 {
+        font-size: 5rem;
+        line-height: 100px;
+    }
+
+    .wholecontainer {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .explore {
+        grid-template-columns: 1fr;
+    }
+
+    .footerbox {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .selection {
+        width: 100%;
+    }
+
+    footer h1 {
+        font-size: 6rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .headcon h1 {
+        font-size: 3rem;
+        line-height: 80px;
+    }
+
+    .buildingimg {
+        border-radius: 30px;
+    }
+
+    .buildingimg img {
+        border-radius: 30px;
+    }
+
+    .wholecontainer .box img,
+    .smallbox img {
+        width: 100%;
+        height: auto;
+        border-radius: 30px;
+    }
+
+    .footerbox {
+        grid-template-columns: 1fr;
+    }
+
+    .login button {
+        font-size: 1rem;
+        padding: 8px 12px;
+    }
+
+    .smallbox h1 {
+        margin: 10px;
+        font-size: 1rem;
+    }
+
+    footer h1 {
+        font-size: 4rem;
+    }
+}
